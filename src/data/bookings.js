@@ -1,0 +1,8 @@
+// export const MOCK_BOOKINGS = [
+//   { id: "BK001", talentId: 1, talent: "Priya Sharma", talentAvatar: "🎤", client: "Anjali Kapoor", date: "Apr 20, 2025", amount: 2500, status: "Confirmed", event: "Wedding Sangeet",      notes: "2 hours performance, classic Bollywood", createdAt: "Mar 5, 2025" },
+//   { id: "BK002", talentId: 8, talent: "Dev Kapoor",   talentAvatar: "🪄", client: "TechCorp Ltd.", date: "Mar 30, 2025", amount: 5000, status: "Confirmed", event: "Corporate Party",      notes: "45-min stage magic show",               createdAt: "Mar 3, 2025" },
+//   { id: "BK003", talentId: 3, talent: "Leila Nair",   talentAvatar: "💃", client: "Neha Joshi",    date: "Apr 12, 2025", amount: 3500, status: "Pending",   event: "Arangetram",            notes: "Full ceremony performance",             createdAt: "Mar 8, 2025" },
+//   { id: "BK004", talentId: 4, talent: "Arjun Patel",  talentAvatar: "🎸", client: "Raj Patel",     date: "Apr 5, 2025",  amount: 1500, status: "Cancelled", event: "Birthday Party",        notes: "Acoustic set 1 hour",                   createdAt: "Mar 1, 2025" },
+//   { id: "BK005", talentId: 5, talent: "Meera Joshi",  talentAvatar: "🎨", client: "Simran Kaur",   date: "Apr 18, 2025", amount: 4000, status: "Confirmed", event: "Portrait Commission",   notes: "Family portrait oil painting",          createdAt: "Mar 10, 2025" },
+//   { id: "BK006", talentId: 2, talent: "Rohan Mehta",  talentAvatar: "♟️", client: "Vihan Desai",   date: "Apr 8, 2025",  amount: 800,  status: "Completed", event: "Chess Coaching",        notes: "8-session package for beginner",        createdAt: "Feb 20, 2025" },
+// ];

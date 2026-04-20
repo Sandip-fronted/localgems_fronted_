@@ -1,0 +1,10 @@
+// export const MOCK_REVIEWS = [
+//   { id: 1, talentId: 1, reviewer: "Anjali Kapoor", avatar: "👩", rating: 5, text: "Priya was absolutely mesmerizing! Every guest was spellbound. Professional, punctual, and incredibly talented. Will definitely book again!", date: "Apr 22, 2025", event: "Wedding Sangeet" },
+//   { id: 2, talentId: 1, reviewer: "Neha Joshi",    avatar: "👩", rating: 5, text: "Outstanding performance at our cultural event. Priya's voice is divine. She went above and beyond our expectations.", date: "Mar 15, 2025", event: "Cultural Event" },
+//   { id: 3, talentId: 3, reviewer: "Simran Kaur",   avatar: "👩", rating: 5, text: "Leila is a true artist. Her Bharatanatyam was so graceful and expressive. The audience gave her a standing ovation!", date: "Apr 14, 2025", event: "Stage Performance" },
+//   { id: 4, talentId: 8, reviewer: "Raj Patel",     avatar: "👨", rating: 5, text: "Dev had the entire office cracking up! His magic tricks were mind-blowing. Best corporate event we've ever had.", date: "Apr 2, 2025",  event: "Corporate Party" },
+//   { id: 5, talentId: 5, reviewer: "Anjali Kapoor", avatar: "👩", rating: 4, text: "Meera's portrait captured our family perfectly. The details are stunning. Took a bit longer than estimated but worth every rupee.", date: "Apr 20, 2025", event: "Family Portrait" },
+//   { id: 6, talentId: 4, reviewer: "Neha Joshi",    avatar: "👩", rating: 5, text: "Arjun's original compositions were soul-touching. He understood our vibe perfectly and delivered a magical evening.", date: "Mar 28, 2025", event: "Birthday Party" },
+//   { id: 7, talentId: 2, reviewer: "Vihan Desai",   avatar: "👨", rating: 4, text: "Rohan is patient and explains concepts clearly. My son improved significantly in 8 sessions. Highly recommend for beginners.", date: "Mar 30, 2025", event: "Chess Coaching" },
+//   { id: 8, talentId: 7, reviewer: "Raj Patel",     avatar: "👨", rating: 5, text: "Anjali's Kathak choreography for our daughter's wedding was breathtaking. All guests loved it! Very professional.", date: "Apr 5, 2025", event: "Wedding" },
+// ];
